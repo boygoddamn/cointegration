@@ -1,0 +1,11 @@
+{
+  "name": "maker_no_hedge",
+  "data_dir": "/path/to/market_data",
+  "output_dir": "/path/to/output/directory",
+  "data_latency_secs": 1,
+  "horizon_days": 400,
+  "max_contracts_per_order": 10.0,
+  "pairs": [
+    "BTCUSD_DERIBIT"
+  ]
+}      
